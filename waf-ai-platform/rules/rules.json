@@ -1,0 +1,478 @@
+[
+    {
+        "rule_id": "WAF-RULE-9D3F4D35",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.65,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:47:55.606163",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-F3D06903",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.74,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:47:55.620477",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-7089C6AD",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.59,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:51:37.974892",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-63E04EDC",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.43,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:52:13.500854",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-8E319789",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.61,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:52:29.693426",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-428FFD65",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:57:03.713948",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-4E5589EE",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:59:23.476634",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-3FA954E1",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T11:59:41.552031",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-B8365204",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:00:18.049527",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-1B5F44E8",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:00:52.586148",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-D3F6669B",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:02:26.412626",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-1659080B",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:02:28.826821",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-F66C56CD",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:03:25.028593",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-12D0F7F2",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.7,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:07:21.420603",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-A2900549",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:08:55.289405",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-64922E68",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.72,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:09:55.387002",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-DD90534F",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.7,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:17:47.727343",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-87E9B554",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.74,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:18:28.467268",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-2C93E52E",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.65,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:18:40.385801",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-E8239667",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.69,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:19:04.612398",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-24B27477",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.65,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:19:04.622451",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-27242C80",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.69,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:19:46.808451",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-1B2E514A",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.42,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:19:46.817975",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-900D29F9",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:24:54.234802",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-7BFBE8AA",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.7,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:27:59.911979",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-4EDE9E46",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.83,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:32:57.182760",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-72D3A7DA",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.7,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:35:01.357220",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-C0A4E63D",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.7,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:40:50.023618",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-2AAC2E31",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:48:38.929633",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-DA6FD21A",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.85,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:52:12.090244",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-18AA1AFE",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.85,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:52:35.768367",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-4180254F",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:58:51.659755",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-81E8B620",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T12:59:42.053037",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    },
+    {
+        "rule_id": "WAF-RULE-6E7DA68F",
+        "attack_type": "UNKNOWN_ANOMALY",
+        "severity": "MEDIUM",
+        "confidence": 0.56,
+        "trigger_count": 1,
+        "timestamp": "2026-05-08T14:52:21.031576",
+        "action": "ALERT",
+        "reason": "Low confidence attack classification",
+        "conditions": {
+            "source_ip_match": "requires_ip_extraction",
+            "high_anomaly_score": true
+        }
+    }
+]

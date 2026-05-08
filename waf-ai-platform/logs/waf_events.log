@@ -1,0 +1,134 @@
+2026-05-08 14:01:36,280 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:01:36,280 [INFO] Models are ready for inference.
+2026-05-08 14:08:36,033 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:08:36,033 [INFO] Models are ready for inference.
+2026-05-08 14:14:13,898 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:14:13,899 [INFO] Models are ready for inference.
+2026-05-08 14:15:30,765 [ERROR] Error processing file Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv: 6 validation errors for TrafficFeatures
+Destination Port
+  Field required [type=missing, input_value={' Destination Port': 22,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Max
+  Field required [type=missing, input_value={' Destination Port': 22,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Mean
+  Field required [type=missing, input_value={' Destination Port': 22,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Bwd Packet Length Std
+  Field required [type=missing, input_value={' Destination Port': 22,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Flow Packets/s
+  Field required [type=missing, input_value={' Destination Port': 22,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+min_seg_size_forward
+  Field required [type=missing, input_value={' Destination Port': 22,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+2026-05-08 14:16:08,389 [ERROR] Error processing file Tuesday-WorkingHours.pcap_ISCX.csv: 6 validation errors for TrafficFeatures
+Destination Port
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Max
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Mean
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Bwd Packet Length Std
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Flow Packets/s
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+min_seg_size_forward
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+2026-05-08 14:16:55,923 [ERROR] Error processing file Tuesday-WorkingHours.pcap_ISCX.csv: 6 validation errors for TrafficFeatures
+Destination Port
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Max
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Mean
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Bwd Packet Length Std
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Flow Packets/s
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+min_seg_size_forward
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+2026-05-08 14:26:17,799 [ERROR] Error processing file Tuesday-WorkingHours.pcap_ISCX.csv: 6 validation errors for TrafficFeatures
+Destination Port
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Max
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Fwd Packet Length Mean
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Bwd Packet Length Std
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+Flow Packets/s
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+min_seg_size_forward
+  Field required [type=missing, input_value={' Destination Port': 88,...: 0, ' Label': 'BENIGN'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/missing
+2026-05-08 14:27:19,619 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:27:19,619 [INFO] Models are ready for inference.
+2026-05-08 14:28:03,244 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:28:03,245 [INFO] Models are ready for inference.
+2026-05-08 14:28:26,089 [ERROR] Error during prediction: Input X contains infinity or a value too large for dtype('float64').
+2026-05-08 14:28:26,089 [ERROR] Error processing file Tuesday-WorkingHours.pcap_ISCX.csv: Input X contains infinity or a value too large for dtype('float64').
+2026-05-08 14:29:19,572 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:29:19,573 [INFO] Models are ready for inference.
+2026-05-08 14:31:07,101 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:31:07,102 [INFO] Models are ready for inference.
+2026-05-08 14:39:18,469 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:39:18,469 [INFO] Models are ready for inference.
+2026-05-08 14:40:24,444 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 14:40:24,444 [INFO] Models are ready for inference.
+2026-05-08 17:15:01,271 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 17:15:01,271 [INFO] Models are ready for inference.
+2026-05-08 17:17:55,607 [INFO] Generated temporary WAF rule: WAF-RULE-9D3F4D35 (Reason: Low confidence attack classification)
+2026-05-08 17:17:55,621 [INFO] Generated temporary WAF rule: WAF-RULE-F3D06903 (Reason: Low confidence attack classification)
+2026-05-08 17:21:37,975 [INFO] Generated temporary WAF rule: WAF-RULE-7089C6AD (Reason: Low confidence attack classification)
+2026-05-08 17:22:13,502 [INFO] Generated temporary WAF rule: WAF-RULE-63E04EDC (Reason: Low confidence attack classification)
+2026-05-08 17:22:29,694 [INFO] Generated temporary WAF rule: WAF-RULE-8E319789 (Reason: Low confidence attack classification)
+2026-05-08 17:27:03,714 [INFO] Generated temporary WAF rule: WAF-RULE-428FFD65 (Reason: Low confidence attack classification)
+2026-05-08 17:29:23,477 [INFO] Generated temporary WAF rule: WAF-RULE-4E5589EE (Reason: Low confidence attack classification)
+2026-05-08 17:29:41,553 [INFO] Generated temporary WAF rule: WAF-RULE-3FA954E1 (Reason: Low confidence attack classification)
+2026-05-08 17:30:18,050 [INFO] Generated temporary WAF rule: WAF-RULE-B8365204 (Reason: Low confidence attack classification)
+2026-05-08 17:30:52,587 [INFO] Generated temporary WAF rule: WAF-RULE-1B5F44E8 (Reason: Low confidence attack classification)
+2026-05-08 17:32:26,413 [INFO] Generated temporary WAF rule: WAF-RULE-D3F6669B (Reason: Low confidence attack classification)
+2026-05-08 17:32:28,828 [INFO] Generated temporary WAF rule: WAF-RULE-1659080B (Reason: Low confidence attack classification)
+2026-05-08 17:33:25,030 [INFO] Generated temporary WAF rule: WAF-RULE-F66C56CD (Reason: Low confidence attack classification)
+2026-05-08 17:37:21,422 [INFO] Generated temporary WAF rule: WAF-RULE-12D0F7F2 (Reason: Low confidence attack classification)
+2026-05-08 17:38:55,291 [INFO] Generated temporary WAF rule: WAF-RULE-A2900549 (Reason: Low confidence attack classification)
+2026-05-08 17:39:55,389 [INFO] Generated temporary WAF rule: WAF-RULE-64922E68 (Reason: Low confidence attack classification)
+2026-05-08 17:47:47,729 [INFO] Generated temporary WAF rule: WAF-RULE-DD90534F (Reason: Low confidence attack classification)
+2026-05-08 17:48:28,468 [INFO] Generated temporary WAF rule: WAF-RULE-87E9B554 (Reason: Low confidence attack classification)
+2026-05-08 17:48:40,387 [INFO] Generated temporary WAF rule: WAF-RULE-2C93E52E (Reason: Low confidence attack classification)
+2026-05-08 17:49:04,614 [INFO] Generated temporary WAF rule: WAF-RULE-E8239667 (Reason: Low confidence attack classification)
+2026-05-08 17:49:04,624 [INFO] Generated temporary WAF rule: WAF-RULE-24B27477 (Reason: Low confidence attack classification)
+2026-05-08 17:49:46,810 [INFO] Generated temporary WAF rule: WAF-RULE-27242C80 (Reason: Low confidence attack classification)
+2026-05-08 17:49:46,820 [INFO] Generated temporary WAF rule: WAF-RULE-1B2E514A (Reason: Low confidence attack classification)
+2026-05-08 17:54:54,237 [INFO] Generated temporary WAF rule: WAF-RULE-900D29F9 (Reason: Low confidence attack classification)
+2026-05-08 17:57:59,913 [INFO] Generated temporary WAF rule: WAF-RULE-7BFBE8AA (Reason: Low confidence attack classification)
+2026-05-08 18:02:57,184 [INFO] Generated temporary WAF rule: WAF-RULE-4EDE9E46 (Reason: Low confidence attack classification)
+2026-05-08 18:05:01,358 [INFO] Generated temporary WAF rule: WAF-RULE-72D3A7DA (Reason: Low confidence attack classification)
+2026-05-08 18:10:50,026 [INFO] Generated temporary WAF rule: WAF-RULE-C0A4E63D (Reason: Low confidence attack classification)
+2026-05-08 18:18:38,931 [INFO] Generated temporary WAF rule: WAF-RULE-2AAC2E31 (Reason: Low confidence attack classification)
+2026-05-08 18:22:12,093 [INFO] Generated temporary WAF rule: WAF-RULE-DA6FD21A (Reason: Low confidence attack classification)
+2026-05-08 18:22:35,770 [INFO] Generated temporary WAF rule: WAF-RULE-18AA1AFE (Reason: Low confidence attack classification)
+2026-05-08 18:28:51,663 [INFO] Generated temporary WAF rule: WAF-RULE-4180254F (Reason: Low confidence attack classification)
+2026-05-08 18:29:42,058 [INFO] Generated temporary WAF rule: WAF-RULE-81E8B620 (Reason: Low confidence attack classification)
+2026-05-08 20:13:46,086 [INFO] Starting up AI WAF / IDS platform...
+2026-05-08 20:13:46,087 [INFO] Models are ready for inference.
+2026-05-08 20:22:21,034 [INFO] Generated temporary WAF rule: WAF-RULE-6E7DA68F (Reason: Low confidence attack classification)

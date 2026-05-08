@@ -1,0 +1,32 @@
+# ─── IDS Backend — Python Dependencies ────────────────────────────────────────
+#
+# Install with:  pip install -r requirements.txt
+#
+# Versions are pinned to the minimum required; upgrade as needed after testing.
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Web framework & ASGI server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Data validation (Pydantic v2 is the default for FastAPI >= 0.100)
+pydantic>=2.7.0
+
+# Machine learning & numerical computing
+scikit-learn>=1.4.0
+numpy>=1.26.0
+scipy>=1.13.0          # Required by scikit-learn's PowerTransformer
+pandas>=2.2.0          # Used by training script for data loading
+
+# Gradient-boosted trees (binary + multi-class classifiers)
+xgboost>=2.0.0
+
+# Model serialisation (faster and smaller than pickle for sklearn/xgboost)
+joblib>=1.4.0
+
+# HTTP client for testing / integration (optional but recommended)
+httpx>=0.27.0
+
+# ─── Development / Testing ────────────────────────────────────────────────────
+pytest>=8.2.0
+pytest-asyncio>=0.23.0

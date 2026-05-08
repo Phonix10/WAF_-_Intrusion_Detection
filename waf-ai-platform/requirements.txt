@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+python-multipart
+plotly
+joblib
+matplotlib
+openpyxl
